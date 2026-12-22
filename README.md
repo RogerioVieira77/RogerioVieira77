@@ -1,9 +1,10 @@
 # 👩🏻‍💻 Rogerio Vieira
 
+**`Gerente de Tecnologia`**
 **`Arquiteto de Soluções`**
 **`Engenheiro de Sistemas`**
 **`Desenvolvedor FullStack`**
-**`Especialista em IoT e em Automação Comercial`**
+**`Especialista em IoT e em Automação`**
 
 ## Sobre Mim
 
